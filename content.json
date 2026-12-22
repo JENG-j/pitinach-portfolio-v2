@@ -296,7 +296,27 @@
         }
       ],
       "images": [],
-      "link": "https://www.youtube.com/@GripTheWorld-s9k"
+      "link": "https://www.youtube.com/@GripTheWorld-s9k",
+      "channels": [
+        [
+          "youtube",
+          "YouTube",
+          "YouTube",
+          "https://www.youtube.com/@GripTheWorld-s9k"
+        ],
+        [
+          "tiktok",
+          "TikTok",
+          "TikTok",
+          "https://www.tiktok.com/@griptheworld"
+        ],
+        [
+          "instagram",
+          "Instagram",
+          "Instagram",
+          "https://www.instagram.com/griptheworld.channel/"
+        ]
+      ]
     },
     {
       "id": "taiwan-exchange",
